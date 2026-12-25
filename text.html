@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ID CARD GENERATOR</title>
+    <link rel="stylesheet" href="text.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+
+<body>
+
+<h1 id="heading">WELCOME !!!</h1>
+
+<form id="hii">
+
+    <h2>ID CARD GENERATOR</h2>
+
+    <label>Name :</label>
+    <input type="text" id="name" required>
+    <br><br>
+
+    <label>Date of Birth :</label>
+    <input type="date" id="dob" required>
+    <br><br>
+
+    <label>Mobile No :</label>
+    <input type="text" id="mobile" required>
+    <br><br>
+
+    <label>School Name :</label>
+    <input type="text" id="school" required>
+    <br><br>
+
+    <label>Joining Date :</label>
+    <input type="date" id="joining" required>
+    <br><br>
+
+    <label>Category :</label>
+    <select id="category">
+        <option>Ajstable</option>
+        <option>Quad</option>
+        <option>Inline</option>
+    </select>
+    <br><br>
+
+    <label>Photo :</label>
+    <input type="file" id="image" accept="image/*" required>
+    <br><br>
+
+    <button id="Submit" type="submit">Submit</button>
+
+</form>
+
+
+<div class="id-card" id="card">
+
+    <div class="card-top">
+        STUDENT ID CARD
+    </div>
+
+    <div class="Card-img">
+        <img id="preview">
+    </div>
+
+    <div id="qrcode"></div>
+
+    <div class="footer">
+        Scan QR Code to View Details
+    </div>
+
+</div>
+
+<button id="but1" onclick="window.print()">Download ID Card</button>
+
+<button id="but2" onclick="newcard()">Create New ID Card</button>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

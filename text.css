@@ -1,0 +1,105 @@
+#hii {
+    background: rgb(157,157,177);
+    padding: 30px;
+    border-radius: 15px;
+    width: 500px;
+    max-width: 500px;
+    text-align: center;
+    height: 550px;
+    margin: auto;
+    font-size: larger;
+    box-sizing: border-box;
+}
+
+#heading {
+    text-align: center;
+}
+
+#Submit {
+    margin: auto;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+.id-card {
+    width: 260px;
+    background: white;
+    margin: 50px auto;
+    border-radius: 12px;
+    box-shadow: 0 0 10px gray;
+    overflow: hidden;
+    text-align: center;
+    display: none;
+}
+
+.card-top {
+    background: #4a6cf7;
+    color: white;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.Card-img {
+    width: 100px;
+    height: 100px;
+    margin: 15px auto;
+    overflow: hidden;
+    border-radius: 50%;
+    border: 4px solid blue;
+}
+
+.Card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#qrcode {
+    display: flex;
+    justify-content: center;
+    margin: 15px;
+}
+
+.footer {
+    background: #eee;
+    padding: 10px;
+    color: #555;
+    font-weight: bold;
+}
+
+#but1, #but2 {
+    display: none;
+    background: blue;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 10px auto;
+}
+
+#but1:hover, #but2:hover {
+    background: red;
+}
+
+@media print {
+
+    body * {
+        visibility: hidden;
+    }
+
+    #card, #card * {
+        visibility: visible;
+    }
+
+    #card {
+        display: block;
+        position: absolute;
+        left: 0;
+        top: 0;
+        margin: 0;
+        box-shadow: none;
+    }
+
+}
